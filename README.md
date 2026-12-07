@@ -1,51 +1,98 @@
-# Kartik Bhardwaj
-
-I build developer tools in Python and TypeScript. Lately I’ve been working on a question that comes up whenever I use a coding or browser agent. When it says the job is done, how can I check?
-
-Contact me at [kartikbhardwaj.0705@gmail.com](mailto:kartikbhardwaj.0705@gmail.com)
-
-## AI developer tools
-
-### OmniCLI
-
-I can give a team of coding agents one goal from my terminal. A lead breaks it into tasks, workers edit the project, and OmniCLI runs each task’s checks before the lead reviews the changes. Git checkpoints let me look back at exactly what each worker delivered. [Source and quick start](https://github.com/Kartik-99999/mniCLI) · [See the terminal interface](https://github.com/Kartik-99999/mniCLI/blob/main/docs/chat.png)
-
-### Project Chimera
-
-I built a referee for browser agents that checks what happened on the page. In a 30-run experiment on a single workflow, Muse Spark claimed success 20 times. The referee confirmed 18 and caught two cases where the agent had created duplicates. [Source](https://github.com/Kartik-99999/project-chimera) · [Three-minute demo](https://github.com/Kartik-99999/project-chimera/releases/tag/v1.0-demo) · [Experiment and results](https://github.com/Kartik-99999/project-chimera/blob/main/experiments/model-baseline-v1/REPORT.md)
-
-## Systems and applications
-
-- **PRAHARÍ** connects unusual events across a network so an analyst can follow an incident and audit the response. Its detector scored 0.845 macro ROC-AUC across the DDoS and port-scan evaluations on held-out CIC-IDS-2017 data. [Source](https://github.com/Kartik-99999/prahari) · [Verification report](https://github.com/Kartik-99999/prahari/blob/main/VERIFICATION_REPORT.md)
-- **School ERP** gives each school its own subdomain on one FastAPI and Next.js deployment. Admissions staff can turn an accepted application into a student record, and students can check attendance and fees through their portal. [Source](https://github.com/Kartik-99999/School-Erp) · [Architecture and implementation](https://github.com/Kartik-99999/School-Erp/blob/main/PROJECT_OVERVIEW.md)
-- **DefencePost** is an independent Indian defence publication. I built the reader-facing site and the pipeline that gathers stories, prepares articles, and publishes them each morning. [Read the publication](https://www.defencepost.live) · [Front end](https://github.com/Kartik-99999/defence_post) · [Publishing pipeline](https://github.com/Kartik-99999/defencepost-automation)
-- **CelebrationCraft** turns someone’s photos and message into a personalised event website. The four-step order flow includes template selection, Razorpay checkout, and WhatsApp delivery. [Try the site](https://celebrationcraft.vercel.app) · [Source](https://github.com/Kartik-99999/celebrationcraft)
-
-
-## Tools I use
-
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-  <img alt="React" src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img alt="Neo4j" src="https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white" />
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img alt="Tailwind" src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+<!-- Portfolio header: self-hosted SVG, no external image services required. -->
+<p align="center">
+  <img src="./assets/portfolio-banner.svg" alt="Kartik Bhardwaj — Build. Measure. Verify. AI reliability, secure systems and geospatial simulation." width="100%" />
 </p>
 
-<details>
-<summary>GitHub activity</summary>
-
-<p>
-  <img src="https://streak-stats.demolab.com/?user=Kartik-99999&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideNums=8B949E&sideLabels=8B949E&dates=6E7681&currStreakNum=C9D1D9&stroke=30363D" alt="Contribution streak" />
+<h1 align="center">Kartik Bhardwaj</h1>
+<p align="center"><strong>Second-year B.Tech CSE student · AI systems · Security · Scientific computing</strong></p>
+<p align="center">
+  <a href="mailto:kartikbhardwaj.0705@gmail.com">Email</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Kartik-99999?tab=repositories">Explore repositories</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Kartik-99999/project-chimera/releases/tag/v1.0-demo">Watch my AI agent demo</a>
 </p>
 
-<p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kartik-99999&bg_color=00000000&color=8B949E&line=58A6FF&point=C9D1D9&area=true&hide_border=true" alt="Contribution activity" />
-</p>
+I build software around a question: **how do we know a system actually did what it claims?** My projects explore independently verifiable AI agents, secure developer tooling, spatial simulation and practical full-stack systems. I care about reproducible evidence, explicit limitations and software that can be tested rather than just demonstrated.
 
-</details>
+---
+
+## Selected engineering work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>01 / Project Chimera</h3>
+<p><strong>AI agent reliability · Research engineering</strong></p>
+<p>A deterministic, model-free referee for autonomous browser agents. Independently checks page state, observes tool actions and seals execution evidence.</p>
+<p><strong>Measured:</strong> in a 30-episode single-workflow experiment, 18 of 20 claimed successes were verified; two were false successes.</p>
+<p><a href="https://github.com/Kartik-99999/project-chimera"><strong>Repository</strong></a> · <a href="https://github.com/Kartik-99999/project-chimera/blob/main/experiments/model-baseline-v1/REPORT.md">Experiment</a> · <a href="https://github.com/Kartik-99999/project-chimera/releases/tag/v1.0-demo">Demo</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>02 / Urban Digital Twin</h3>
+<p><strong>Geospatial systems · Scientific simulation</strong></p>
+<p>An interactive 3D city prototype for exploring rainfall, terrain, underground infrastructure and proposed urban interventions in an approximate Chennai map context.</p>
+<p><strong>Scope:</strong> synthetic study inputs and analytical checks; not a calibrated municipal planning or flood prediction system.</p>
+<p><a href="https://github.com/Kartik-99999/urban-digital-twin-prototype"><strong>Repository</strong></a> · <a href="https://github.com/Kartik-99999/urban-digital-twin-prototype/actions">Engineering checks</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>03 / PRAHARÍ</h3>
+<p><strong>Cybersecurity · Threat intelligence</strong></p>
+<p>Graph-based incident investigation with anomaly detection, attribution, incident response and auditable security decisions.</p>
+<p><strong>Measured:</strong> 0.8452 macro ROC-AUC on held-out CIC-IDS-2017 DDoS and port-scan evaluations, as reported in the verification report.</p>
+<p><a href="https://github.com/Kartik-99999/prahari"><strong>Repository</strong></a> · <a href="https://github.com/Kartik-99999/prahari/blob/main/VERIFICATION_REPORT.md">Verification</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>04 / ERPCore</h3>
+<p><strong>Enterprise SaaS · Multi-tenant architecture</strong></p>
+<p>School management platform with tenant-isolated PostgreSQL data, FastAPI services, Next.js interfaces and role-based workflows spanning admissions, academics and operations.</p>
+<p><strong>Focus:</strong> database-level isolation, authorization and security regression testing.</p>
+<p><a href="https://github.com/Kartik-99999/School-Erp"><strong>Repository</strong></a> · <a href="https://github.com/Kartik-99999/School-Erp/blob/main/PROJECT_OVERVIEW.md">Architecture</a></p>
+</td>
+</tr>
+</table>
+
+## Evidence, not just claims
+
+| Experiment | Observed result | Evidence |
+| :--- | :--- | :--- |
+| Chimera — browser agent verification | 2 false successes identified among 20 claimed successes | [Experiment report](https://github.com/Kartik-99999/project-chimera/blob/main/experiments/model-baseline-v1/REPORT.md) |
+| PRAHARÍ — held-out network detection | 0.8452 macro ROC-AUC | [Verification report](https://github.com/Kartik-99999/prahari/blob/main/VERIFICATION_REPORT.md) |
+| Urban Digital Twin — automated engineering checks | Successful recorded main-branch workflow | [CI run](https://github.com/Kartik-99999/urban-digital-twin-prototype/actions/runs/47557869586) |
+
+*Results are scoped to their documented experiments and configurations. They are not claims of universal accuracy, independent replication or production certification.*
+
+## Tools and products
+
+| Project | What it does | Explore |
+| :--- | :--- | :--- |
+| **OmniCLI** | Coordinates coding agents using goal decomposition, Git worktrees, task checks, budgets and checkpoints. | [Code](https://github.com/Kartik-99999/mniCLI) · [Terminal UI](https://github.com/Kartik-99999/mniCLI/blob/main/docs/chat.png) |
+| **DefencePost** | Unified journalism platform with a reader frontend, editorial backend and automated publishing workflows. | [Code](https://github.com/Kartik-99999/defencepost) · [Website](https://www.defencepost.live) |
+| **CelebrationCraft** | Personalized event websites with templates, payment verification, publishing and delivery workflows. | [Code](https://github.com/Kartik-99999/celebrationcraft) · [Website](https://celebrationcraft.vercel.app) |
+| **Banking System** | Academic Java/MySQL project exploring transaction integrity, OOP, desktop interfaces and HTTP APIs. | [Code](https://github.com/Kartik-99999/banking-system) |
+
+## Engineering toolkit
+
+| Area | Technologies |
+| :--- | :--- |
+| Languages | Python · TypeScript · JavaScript · Java · C++ · SQL |
+| Web and APIs | FastAPI · Next.js · React · Node.js · Express |
+| Data and infrastructure | PostgreSQL · Redis · Neo4j · MongoDB · Docker |
+| AI and verification | Agent orchestration · Playwright · pytest · policy enforcement |
+| Geospatial | CesiumJS · OpenStreetMap · terrain and hydrology modeling |
+| Engineering workflow | Git · GitHub Actions · automated testing · security review |
+
+## Currently exploring
+
+- **Trustworthy AI:** independent verification, deterministic authorization and evidence-backed agent execution.
+- **Computational cities:** interactive digital twins, scientific validation and spatial decision support.
+- **Secure systems:** tenant isolation, least privilege, reproducible security checks and reliable deployment.
+
+I use AI-assisted development alongside source review, testing and independent verification. My goal is to improve both the systems I build and my own understanding of their foundations.
+
+---
+
+<p align="center"><strong>Interested in research collaborations, engineering internships and hackathons.</strong></p>
+<p align="center"><a href="mailto:kartikbhardwaj.0705@gmail.com">Get in touch</a> · <a href="https://github.com/Kartik-99999?tab=repositories">All public projects</a></p>
