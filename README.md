@@ -21,7 +21,6 @@ I built a referee for browser agents that checks what happened on the page. In a
 - **DefencePost** is an independent Indian defence publication. I built the reader-facing site and the pipeline that gathers stories, prepares articles, and publishes them each morning. [Read the publication](https://www.defencepost.live) · [Front end](https://github.com/Kartik-99999/defence_post) · [Publishing pipeline](https://github.com/Kartik-99999/defencepost-automation)
 - **CelebrationCraft** turns someone’s photos and message into a personalised event website. The four-step order flow includes template selection, Razorpay checkout, and WhatsApp delivery. [Try the site](https://celebrationcraft.vercel.app) · [Source](https://github.com/Kartik-99999/celebrationcraft)
 
-I also built a **data structures visualizer** with Bhavya, Ishika, and Rishika. Its browser interface drives a C++ backend so you can step through operations on linked lists, stacks, and queues.
 
 ## Tools I use
 
