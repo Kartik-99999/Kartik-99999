@@ -29,11 +29,11 @@ I build software around a question: **how do we know a system actually did what 
 <p><a href="https://github.com/Kartik-99999/project-chimera"><strong>Repository</strong></a> · <a href="https://github.com/Kartik-99999/project-chimera/blob/main/experiments/model-baseline-v1/REPORT.md">Experiment</a> · <a href="https://github.com/Kartik-99999/project-chimera/releases/tag/v1.0-demo">Demo</a></p>
 </td>
 <td width="50%" valign="top">
-<h3>02 / Urban Digital Twin</h3>
-<p><strong>Geospatial systems · Scientific simulation</strong></p>
-<p>An interactive 3D city prototype for exploring rainfall, terrain, underground infrastructure and proposed urban interventions in an approximate Chennai map context.</p>
-<p><strong>Scope:</strong> synthetic study inputs and analytical checks; not a calibrated municipal planning or flood prediction system.</p>
-<p><a href="https://github.com/Kartik-99999/urban-digital-twin-prototype"><strong>Repository</strong></a> · <a href="https://github.com/Kartik-99999/urban-digital-twin-prototype/actions">Engineering checks</a></p>
+<h3>02 / OmniCLI</h3>
+<p><strong>Multi-agent orchestration · Developer tooling</strong></p>
+<p>A terminal-based engineering team that coordinates Claude, Codex, agy and Muse to plan, implement, verify and review software projects.</p>
+<p><strong>Focus:</strong> isolated Git worktrees, task-level checks, approval gates, execution budgets and replayable checkpoints. Tested on macOS.</p>
+<p><a href="https://github.com/Kartik-99999/mniCLI"><strong>Repository</strong></a> · <a href="https://github.com/Kartik-99999/mniCLI/blob/main/docs/chat.png">Terminal interface</a> · <a href="https://github.com/Kartik-99999/mniCLI/tree/main/tests">Test suite</a></p>
 </td>
 </tr>
 <tr>
@@ -60,7 +60,6 @@ I build software around a question: **how do we know a system actually did what 
 | :--- | :--- | :--- |
 | Chimera — browser agent verification | 2 false successes identified among 20 claimed successes | [Experiment report](https://github.com/Kartik-99999/project-chimera/blob/main/experiments/model-baseline-v1/REPORT.md) |
 | PRAHARÍ — held-out network detection | 0.8452 macro ROC-AUC | [Verification report](https://github.com/Kartik-99999/prahari/blob/main/VERIFICATION_REPORT.md) |
-| Urban Digital Twin — automated engineering checks | Successful recorded main-branch workflow | [CI run](https://github.com/Kartik-99999/urban-digital-twin-prototype/actions/runs/47557869586) |
 
 *Results are scoped to their documented experiments and configurations. They are not claims of universal accuracy, independent replication or production certification.*
 
