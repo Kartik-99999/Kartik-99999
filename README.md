@@ -64,15 +64,6 @@ I build software around a question: **how do we know a system actually did what 
 
 *Results are scoped to their documented experiments and configurations. They are not claims of universal accuracy, independent replication or production certification.*
 
-## Tools and products
-
-| Project | What it does | Explore |
-| :--- | :--- | :--- |
-| **OmniCLI** | Coordinates coding agents using goal decomposition, Git worktrees, task checks, budgets and checkpoints. | [Code](https://github.com/Kartik-99999/mniCLI) · [Terminal UI](https://github.com/Kartik-99999/mniCLI/blob/main/docs/chat.png) |
-| **DefencePost** | Unified journalism platform with a reader frontend, editorial backend and automated publishing workflows. | [Code](https://github.com/Kartik-99999/defencepost) · [Website](https://www.defencepost.live) |
-| **CelebrationCraft** | Personalized event websites with templates, payment verification, publishing and delivery workflows. | [Code](https://github.com/Kartik-99999/celebrationcraft) · [Website](https://celebrationcraft.vercel.app) |
-| **Banking System** | Academic Java/MySQL project exploring transaction integrity, OOP, desktop interfaces and HTTP APIs. | [Code](https://github.com/Kartik-99999/banking-system) |
-
 ## Engineering toolkit
 
 | Area | Technologies |
