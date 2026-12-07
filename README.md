@@ -54,15 +54,6 @@ I build software around a question: **how do we know a system actually did what 
 </tr>
 </table>
 
-## Evidence, not just claims
-
-| Experiment | Observed result | Evidence |
-| :--- | :--- | :--- |
-| Chimera — browser agent verification | 2 false successes identified among 20 claimed successes | [Experiment report](https://github.com/Kartik-99999/project-chimera/blob/main/experiments/model-baseline-v1/REPORT.md) |
-| PRAHARÍ — held-out network detection | 0.8452 macro ROC-AUC | [Verification report](https://github.com/Kartik-99999/prahari/blob/main/VERIFICATION_REPORT.md) |
-
-*Results are scoped to their documented experiments and configurations. They are not claims of universal accuracy, independent replication or production certification.*
-
 ## GitHub activity
 
 <p align="center">
