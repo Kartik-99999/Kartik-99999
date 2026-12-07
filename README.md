@@ -63,6 +63,24 @@ I build software around a question: **how do we know a system actually did what 
 
 *Results are scoped to their documented experiments and configurations. They are not claims of universal accuracy, independent replication or production certification.*
 
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/Kartik-99999">
+    <img width="100%" alt="Total GitHub contributions, current daily streak and longest daily streak" src="https://streak-stats.demolab.com/?user=Kartik-99999&amp;timezone=Asia%2FKolkata&amp;background=101C31&amp;border=34465E&amp;stroke=34465E&amp;ring=86DFD3&amp;fire=86DFD3&amp;currStreakNum=F1F5FB&amp;sideNums=F1F5FB&amp;currStreakLabel=86DFD3&amp;sideLabels=B3C1D3&amp;dates=9CABC0&amp;border_radius=12&amp;card_width=840&amp;disable_animations=true" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/Kartik-99999?tab=repositories">
+    <img width="48%" alt="GitHub statistics including total commits, stars, pull requests and issues" src="https://github-readme-stats.vercel.app/api?username=Kartik-99999&amp;include_all_commits=true&amp;show_icons=true&amp;hide_rank=true&amp;custom_title=Engineering%20Activity&amp;bg_color=101C31&amp;border_color=34465E&amp;title_color=86DFD3&amp;text_color=F1F5FB&amp;icon_color=86DFD3&amp;border_radius=12&amp;disable_animations=true&amp;number_format=long" />
+  </a>
+  <a href="https://github.com/Kartik-99999">
+    <img width="48%" alt="Most used languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kartik-99999&amp;layout=compact&amp;langs_count=6&amp;bg_color=101C31&amp;border_color=34465E&amp;title_color=86DFD3&amp;text_color=F1F5FB&amp;border_radius=12&amp;disable_animations=true" />
+  </a>
+</p>
+
+<sub>Activity cards use public GitHub data as available to their providers. Contributions include more than commits; language percentages reflect repository composition, not proficiency.</sub>
+
 ## Engineering toolkit
 
 | Area | Technologies |
