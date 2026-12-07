@@ -17,42 +17,19 @@ I build software around a question: **how do we know a system actually did what 
 
 ---
 
-## Selected engineering work
+## Featured projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>01 / Project Chimera</h3>
-<p><strong>AI agent reliability · Research engineering</strong></p>
-<p>A deterministic, model-free referee for autonomous browser agents. Independently checks page state, observes tool actions and seals execution evidence.</p>
-<p><strong>Measured:</strong> in a 30-episode single-workflow experiment, 18 of 20 claimed successes were verified; two were false successes.</p>
-<p><a href="https://github.com/Kartik-99999/project-chimera"><strong>Repository</strong></a> · <a href="https://github.com/Kartik-99999/project-chimera/blob/main/experiments/model-baseline-v1/REPORT.md">Experiment</a> · <a href="https://github.com/Kartik-99999/project-chimera/releases/tag/v1.0-demo">Demo</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>02 / OmniCLI</h3>
-<p><strong>Multi-agent orchestration · Developer tooling</strong></p>
-<p>A terminal-based engineering team that coordinates Claude, Codex, agy and Muse to plan, implement, verify and review software projects.</p>
-<p><strong>Focus:</strong> isolated Git worktrees, task-level checks, approval gates, execution budgets and replayable checkpoints. Tested on macOS.</p>
-<p><a href="https://github.com/Kartik-99999/mniCLI"><strong>Repository</strong></a> · <a href="https://github.com/Kartik-99999/mniCLI/blob/main/docs/chat.png">Terminal interface</a> · <a href="https://github.com/Kartik-99999/mniCLI/tree/main/tests">Test suite</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>03 / PRAHARÍ</h3>
-<p><strong>Cybersecurity · Threat intelligence</strong></p>
-<p>Graph-based incident investigation with anomaly detection, attribution, incident response and auditable security decisions.</p>
-<p><strong>Measured:</strong> 0.8452 macro ROC-AUC on held-out CIC-IDS-2017 DDoS and port-scan evaluations, as reported in the verification report.</p>
-<p><a href="https://github.com/Kartik-99999/prahari"><strong>Repository</strong></a> · <a href="https://github.com/Kartik-99999/prahari/blob/main/VERIFICATION_REPORT.md">Verification</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>04 / ERPCore</h3>
-<p><strong>Enterprise SaaS · Multi-tenant architecture</strong></p>
-<p>School management platform with tenant-isolated PostgreSQL data, FastAPI services, Next.js interfaces and role-based workflows spanning admissions, academics and operations.</p>
-<p><strong>Focus:</strong> database-level isolation, authorization and security regression testing.</p>
-<p><a href="https://github.com/Kartik-99999/School-Erp"><strong>Repository</strong></a> · <a href="https://github.com/Kartik-99999/School-Erp/blob/main/PROJECT_OVERVIEW.md">Architecture</a></p>
-</td>
-</tr>
-</table>
+**[Project Chimera ↗](https://github.com/Kartik-99999/project-chimera)** — Deterministic verification for autonomous AI agents.  
+<sub>Python · AI Research · [Experiment](https://github.com/Kartik-99999/project-chimera/blob/main/experiments/model-baseline-v1/REPORT.md) · [Demo](https://github.com/Kartik-99999/project-chimera/releases/tag/v1.0-demo)</sub>
+
+**[OmniCLI ↗](https://github.com/Kartik-99999/mniCLI)** — Multi-agent coding orchestration from the terminal.  
+<sub>Python · Developer Tools · [Terminal interface](https://github.com/Kartik-99999/mniCLI/blob/main/docs/chat.png) · [Tests](https://github.com/Kartik-99999/mniCLI/tree/main/tests)</sub>
+
+**[PRAHARÍ ↗](https://github.com/Kartik-99999/prahari)** — Graph-driven threat detection and incident response.  
+<sub>Python · Cybersecurity · [Verification report](https://github.com/Kartik-99999/prahari/blob/main/VERIFICATION_REPORT.md)</sub>
+
+**[ERPCore ↗](https://github.com/Kartik-99999/School-Erp)** — Secure multi-tenant school management platform.  
+<sub>TypeScript · FastAPI · [Architecture](https://github.com/Kartik-99999/School-Erp/blob/main/PROJECT_OVERVIEW.md)</sub>
 
 ## GitHub activity
 
