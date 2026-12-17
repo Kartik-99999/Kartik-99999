@@ -68,13 +68,6 @@ I use AI-assisted development alongside source review, testing and independent v
         </a>
       </td>
     </tr>
-    <tr>
-      <td colspan="2" align="center">
-        <a href="https://github.com/Kartik-99999">
-          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kartik-99999&layout=compact&theme=default" alt="Most Used Languages" width="52%" />
-        </a>
-      </td>
-    </tr>
   </table>
 </div>
 
