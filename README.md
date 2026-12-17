@@ -69,19 +69,15 @@ I use AI-assisted development alongside source review, testing and independent v
       </td>
     </tr>
     <tr>
-      <td width="50%" align="center">
+      <td colspan="2" align="center">
         <a href="https://github.com/Kartik-99999">
-          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kartik-99999&layout=compact&theme=default" alt="Most Used Languages" width="100%" />
-        </a>
-      </td>
-      <td width="50%" align="center">
-        <a href="https://github.com/Kartik-99999">
-          <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kartik-99999&theme=minimal" alt="GitHub Contribution Graph" width="100%" />
+          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kartik-99999&layout=compact&theme=default" alt="Most Used Languages" width="52%" />
         </a>
       </td>
     </tr>
   </table>
 </div>
+
 
 
 ---
