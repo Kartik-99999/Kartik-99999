@@ -51,6 +51,43 @@ I build software around a question: **how do we know a system actually did what 
 
 I use AI-assisted development alongside source review, testing and independent verification. My goal is to improve both the systems I build and my own understanding of their foundations.
 
+<!-- GitHub Stats & Activity Section -->
+## 📈 GitHub Stats & Activity
+
+<div align="center">
+  <table border="0">
+    <tr>
+      <!-- GitHub Streak Stats -->
+      <td width="50%" align="center">
+        <a href="https://github.com/Kartik-9999">
+          <img src="https://github-readme-streak-stats.herokuapp.com/?user=Kartik-9999&theme=default" alt="GitHub Streak Stats" width="100%" />
+        </a>
+      </td>
+      <!-- GitHub General Stats -->
+      <td width="50%" align="center">
+        <a href="https://github.com/Kartik-9999">
+          <img src="https://github-readme-stats.vercel.app/api?username=Kartik-9999&show_icons=true&theme=default&rank_icon=github" alt="Kartik-9999's GitHub Stats" width="100%" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <!-- Top Languages -->
+      <td width="50%" align="center">
+        <a href="https://github.com/Kartik-9999">
+          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kartik-9999&layout=compact&theme=default" alt="Most Used Languages" width="100%" />
+        </a>
+      </td>
+      <!-- Contribution / Activity Graph -->
+      <td width="50%" align="center">
+        <a href="https://github.com/Kartik-9999">
+          <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kartik-9999&theme=react-light" alt="GitHub Contribution Graph" width="100%" />
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
+
+
 ---
 
 <p align="center"><strong>Interested in research collaborations, engineering internships and hackathons.</strong></p>
