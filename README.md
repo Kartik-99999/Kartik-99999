@@ -55,32 +55,28 @@ I use AI-assisted development alongside source review, testing and independent v
 ## 📈 GitHub Stats & Activity
 
 <div align="center">
-  <table border="0">
+  <table>
     <tr>
-      <!-- GitHub Streak Stats -->
       <td width="50%" align="center">
-        <a href="https://github.com/Kartik-9999">
-          <img src="https://github-readme-streak-stats.herokuapp.com/?user=Kartik-9999&theme=default" alt="GitHub Streak Stats" width="100%" />
+        <a href="https://github.com/Kartik-99999">
+          <img src="https://streak-stats.demolab.com/?user=Kartik-99999&theme=default" alt="GitHub Streak Stats" width="100%" />
         </a>
       </td>
-      <!-- GitHub General Stats -->
       <td width="50%" align="center">
-        <a href="https://github.com/Kartik-9999">
-          <img src="https://github-readme-stats.vercel.app/api?username=Kartik-9999&show_icons=true&theme=default&rank_icon=github" alt="Kartik-9999's GitHub Stats" width="100%" />
+        <a href="https://github.com/Kartik-99999">
+          <img src="https://github-readme-stats.vercel.app/api?username=Kartik-99999&show_icons=true&count_private=true&theme=default&rank_icon=github" alt="Kartik-99999's GitHub Stats" width="100%" />
         </a>
       </td>
     </tr>
     <tr>
-      <!-- Top Languages -->
       <td width="50%" align="center">
-        <a href="https://github.com/Kartik-9999">
-          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kartik-9999&layout=compact&theme=default" alt="Most Used Languages" width="100%" />
+        <a href="https://github.com/Kartik-99999">
+          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kartik-99999&layout=compact&theme=default" alt="Most Used Languages" width="100%" />
         </a>
       </td>
-      <!-- Contribution / Activity Graph -->
       <td width="50%" align="center">
-        <a href="https://github.com/Kartik-9999">
-          <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kartik-9999&theme=react-light" alt="GitHub Contribution Graph" width="100%" />
+        <a href="https://github.com/Kartik-99999">
+          <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kartik-99999&theme=minimal" alt="GitHub Contribution Graph" width="100%" />
         </a>
       </td>
     </tr>
