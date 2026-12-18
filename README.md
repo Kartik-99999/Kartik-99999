@@ -4,7 +4,7 @@
 </p>
 
 <h1 align="center">Kartik Bhardwaj</h1>
-<p align="center"><strong>Second-year B.Tech CSE student · AI systems · Security · Scientific computing</strong></p>
+<p align="center"><strong>Second-year B.E CSE student · AI systems · Security · Scientific computing</strong></p>
 <p align="center">
   <a href="mailto:kartikbhardwaj.0705@gmail.com">Email</a>
   &nbsp;·&nbsp;
