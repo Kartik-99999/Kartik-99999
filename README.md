@@ -1,79 +1,37 @@
-<!-- Portfolio header: self-hosted SVG, no external image services required. -->
-<p align="center">
-  <img src="./assets/portfolio-banner.svg" alt="Kartik Bhardwaj — Build. Measure. Verify. AI reliability, secure systems and geospatial simulation." width="100%" />
-</p>
+![Build. Measure. Verify. AI reliability, secure systems and geospatial simulation.](./assets/portfolio-banner.svg)
 
-<h1 align="center">Kartik Bhardwaj</h1>
-<p align="center"><strong>Second-year B.E CSE student · AI systems · Security · Scientific computing</strong></p>
-<p align="center">
-  <a href="mailto:kartikbhardwaj.0705@gmail.com">Email</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Kartik-99999?tab=repositories">Explore repositories</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Kartik-99999/project-chimera/releases/tag/v1.0-demo">Watch my AI agent demo</a>
-</p>
+# Hi, I’m Kartik Bhardwaj
 
-I build software around a question: **how do we know a system actually did what it claims?** My projects explore independently verifiable AI agents, secure developer tooling, spatial simulation and practical full-stack systems. I care about reproducible evidence, explicit limitations and software that can be tested rather than just demonstrated.
+I’m a second-year computer science engineering student. I build tools that check what AI agents actually did, from creating a project in a browser to changing code in a Git repository.
 
----
+I’m interested in **engineering internships, research collaborations and hackathons**. [Email me](mailto:kartikbhardwaj.0705@gmail.com) · [Browse my repositories](https://github.com/Kartik-99999?tab=repositories)
 
-## Featured projects
+## What happens when an agent says “done”?
 
-**[Project Chimera ↗](https://github.com/Kartik-99999/project-chimera)** — Deterministic verification for autonomous AI agents.  
-<sub>Python · AI Research · [Experiment](https://github.com/Kartik-99999/project-chimera/blob/main/experiments/model-baseline-v1/REPORT.md) · [Demo](https://github.com/Kartik-99999/project-chimera/releases/tag/v1.0-demo)</sub>
+In 30 trials with [Project Chimera](https://github.com/Kartik-99999/project-chimera), a browser agent had one task per trial — create a single project. It reported success 20 times. **Chimera verified 18 of those 20 claims.**
 
-**[OmniCLI ↗](https://github.com/Kartik-99999/mniCLI)** — Multi-agent coding orchestration from the terminal.  
-<sub>Python · Developer Tools · [Terminal interface](https://github.com/Kartik-99999/mniCLI/blob/main/docs/chat.png) · [Tests](https://github.com/Kartik-99999/mniCLI/tree/main/tests)</sub>
+In the other two trials, the agent saw a confirmation message after clicking Create more than once. Chimera checked the project list and caught the duplicates. Both cases involved a name with extra spaces at the edges.
 
-**[PRAHARÍ ↗](https://github.com/Kartik-99999/prahari)** — Graph-driven threat detection and incident response.  
-<sub>Python · Cybersecurity · [Verification report](https://github.com/Kartik-99999/prahari/blob/main/VERIFICATION_REPORT.md)</sub>
+[Watch the 94-second demo](https://github.com/Kartik-99999/project-chimera/releases/tag/v1.0-demo) · [Read the experiment report](https://github.com/Kartik-99999/project-chimera/blob/main/experiments/model-baseline-v1/REPORT.md#results)
 
-**[ERPCore ↗](https://github.com/Kartik-99999/School-Erp)** — Secure multi-tenant school management platform.  
-<sub>TypeScript · FastAPI · [Architecture](https://github.com/Kartik-99999/School-Erp/blob/main/PROJECT_OVERVIEW.md)</sub>
+## More projects
 
+### [OmniCLI](https://github.com/Kartik-99999/omniCLI) · Python
 
-## Engineering toolkit
+OmniCLI runs coding agents in separate Git worktrees so you can review each diff and see which checks passed. [Try five routing simulations](https://github.com/Kartik-99999/omniCLI#try-it-without-an-ai-account) without a model account, or [see the terminal interface](https://github.com/Kartik-99999/omniCLI/blob/main/docs/chat.png).
 
-| Area | Technologies |
-| :--- | :--- |
-| Languages | Python · TypeScript · JavaScript · Java · C++ · SQL |
-| Web and APIs | FastAPI · Next.js · React · Node.js · Express |
-| Data and infrastructure | PostgreSQL · Redis · Neo4j · MongoDB · Docker |
-| AI and verification | Agent orchestration · Playwright · pytest · policy enforcement |
-| Geospatial | CesiumJS · OpenStreetMap · terrain and hydrology modeling |
-| Engineering workflow | Git · GitHub Actions · automated testing · security review |
+### [PRAHARÍ](https://github.com/Kartik-99999/prahari) · Python, Neo4j
 
-## Currently exploring
+PRAHARÍ uses a graph of security events to investigate incidents. An early test caught the agent citing harmless events because the results cut off before the suspicious activity. Ranking events by anomaly score helped bring the relevant evidence into view. [See how the investigation was scored](https://github.com/Kartik-99999/prahari/blob/main/docs/LIVE_AGENT_RUN.md).
 
-- **Trustworthy AI:** independent verification, deterministic authorization and evidence-backed agent execution.
-- **Computational cities:** interactive digital twins, scientific validation and spatial decision support.
-- **Secure systems:** tenant isolation, least privilege, reproducible security checks and reliable deployment.
+### [ERPCore](https://github.com/Kartik-99999/School-Erp) · FastAPI, Next.js, PostgreSQL
 
-I use AI-assisted development alongside source review, testing and independent verification. My goal is to improve both the systems I build and my own understanding of their foundations.
+Multiple schools share one deployment. Each school has its own subdomain, and PostgreSQL row-level security limits which records it can access. [Explore the architecture](https://github.com/Kartik-99999/School-Erp#architecture) · [Read the testing guide](https://github.com/Kartik-99999/School-Erp/blob/main/TESTING.md)
 
-<!-- GitHub Stats & Activity Section -->
-## 📈 GitHub Stats & Activity
+## How I work
 
-<div align="center">
-  <table>
-    <tr>
-      <td width="50%" align="center">
-        <a href="https://github.com/Kartik-99999">
-          <img src="https://streak-stats.demolab.com/?user=Kartik-99999&theme=default" alt="GitHub Streak Stats" width="100%" />
-        </a>
-      </td>
-      <td width="50%" align="center">
-        <a href="https://github.com/Kartik-99999">
-          <img src="https://github-readme-stats.vercel.app/api?username=Kartik-99999&show_icons=true&count_private=true&theme=default&rank_icon=github" alt="Kartik-99999's GitHub Stats" width="100%" />
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
+I use AI coding tools, review the generated changes and test the results independently. I’m also exploring how to validate terrain and water-flow models in interactive city simulations.
 
+## GitHub activity
 
-
----
-
-<p align="center"><strong>Interested in research collaborations, engineering internships and hackathons.</strong></p>
-<p align="center"><a href="mailto:kartikbhardwaj.0705@gmail.com">Get in touch</a> · <a href="https://github.com/Kartik-99999?tab=repositories">All public projects</a></p>
+[![Kartik’s GitHub contribution streak](https://streak-stats.demolab.com/?user=Kartik-99999&theme=default)](https://github.com/Kartik-99999)
